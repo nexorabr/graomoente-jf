@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Grão Moente Bruncheria | Juiz de Fora</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bellota:ital,wght@0,400;0,700;1,400;1,700&family=Libre+Franklin:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--tinta:#1d2a26;--terra:#b8522e;--terra-c:#e8a487;--louca:#a8cfc0;--louca-c:#d5e8df;--creme:#f7f0e4;--acai:#c23d7a;--p:clamp(20px,5vw,64px)}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font-family:'Libre Franklin',system-ui,sans-serif;background:var(--creme);color:var(--tinta);line-height:1.55;font-size:17px}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:'Bellota',serif;font-weight:700;line-height:1.08}
+.in{max-width:1180px;margin:0 auto;padding:0 var(--p)}
+section{padding:72px 0}
+.rot{display:block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;margin-bottom:14px}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 24px;background:var(--terra);color:#fff;text-decoration:none;font-weight:700;border:2px solid var(--tinta);box-shadow:4px 4px 0 var(--tinta);border-radius:6px;font-size:16px}
+.bt.cl{background:var(--creme);color:var(--tinta);border-color:var(--creme);box-shadow:4px 4px 0 var(--terra)}
+/* topo */
+.topo{background:var(--tinta);color:var(--creme);padding:0;display:grid;grid-template-columns:minmax(0,1fr)}
+.topo .foto img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:60% 50%}
+.topo .tx{padding:36px var(--p) 56px}
+.topo .marca{font-family:'Bellota';font-style:italic;font-size:19px;color:var(--louca);margin-bottom:18px}
+.topo h1{font-size:clamp(40px,11vw,76px);margin-bottom:20px}
+.topo h1 em{color:var(--terra-c);font-style:italic}
+.topo p{color:#d9d3c5;max-width:46ch;margin-bottom:28px}
+.topo .bs{display:flex;gap:14px;flex-wrap:wrap}
+.terraz{height:14px;background:var(--tinta) radial-gradient(circle at 10% 50%,var(--terra) 3px,transparent 4px) 0 0/46px 14px,radial-gradient(circle at 60% 40%,var(--louca) 3px,transparent 4px) 0 0/58px 14px}
+@media(min-width:900px){.topo{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);min-height:640px;align-items:stretch}
+.topo .tx{order:1;display:flex;flex-direction:column;justify-content:center;padding:80px var(--p)}
+.topo .foto{order:2}.topo .foto img{height:100%;aspect-ratio:auto;min-height:640px}}
+/* faixa */
+.faixa{background:var(--terra);color:#fff;padding:26px 0}
+.faixa .in{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:baseline;justify-content:center;text-align:center}
+.faixa b{font-family:'Bellota';font-size:44px;line-height:1}
+.faixa span{font-size:16px}
+/* vitrine */
+.vit h2,.gal h2,.dep h2,.ped h2,.duv h2,.hor h2{font-size:clamp(32px,8vw,52px);margin-bottom:12px}
+.vit .sub{max-width:52ch;margin-bottom:40px;color:#46524d}
+.vit .rot{color:var(--terra)}
+.grade{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
+.card{background:#fffaf1;border:2px solid var(--tinta);border-radius:8px;box-shadow:7px 7px 0 var(--louca);overflow:hidden;min-width:0}
+.card .pic img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.card .tx{padding:22px 22px 26px}
+.card h3{font-size:27px;margin-bottom:8px}
+.card p{margin-bottom:18px;color:#46524d}
+@media(min-width:760px){.grade{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1000px){.grade{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* casa */
+.casa{background:var(--terra);color:#fff;overflow:hidden}
+.casa .in{display:grid;grid-template-columns:minmax(0,1fr);gap:36px;align-items:center}
+.casa .pic img{width:100%;aspect-ratio:4/5;object-fit:cover;border:3px solid var(--creme);border-radius:200px 200px 8px 8px}
+.casa .rot{color:var(--tinta)}
+.casa h2{font-size:clamp(32px,8vw,54px);margin-bottom:18px}
+.casa p.fr{font-family:'Bellota';font-size:clamp(24px,6vw,34px);line-height:1.25;margin-bottom:20px}
+.casa .fi{color:#fbe6dc;max-width:48ch}
+@media(min-width:900px){.casa .in{grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:72px}}
+/* galeria */
+.gal{background:var(--tinta);color:var(--creme)}
+.gal .rot{color:var(--louca)}
+.gal .sub{color:#c9cfc8;margin-bottom:36px;max-width:50ch}
+.gg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.gg figure{overflow:hidden;border-radius:6px;min-width:0}
+.gg img{width:100%;height:100%;object-fit:cover}
+.g1{grid-column:1/3}.g1 img{aspect-ratio:3/2}
+.g2 img,.g3 img{aspect-ratio:3/4}
+.g4{grid-column:1/3}.g4 img{aspect-ratio:16/10}
+@media(min-width:900px){.gg{grid-template-columns:repeat(4,minmax(0,1fr))}.g1{grid-column:span 2}.g4{grid-column:span 4}.g4 img{aspect-ratio:21/8}.g2,.g3{grid-column:span 1}}
+/* depoimentos */
+.dep{background:var(--louca-c)}
+.dep .rot{color:var(--terra)}
+.dl{display:grid;gap:22px;grid-template-columns:minmax(0,1fr);margin-top:28px}
+.dl blockquote{background:#fffaf1;border:2px solid var(--tinta);border-radius:8px;padding:26px;box-shadow:6px 6px 0 var(--terra)}
+.dl p{font-size:18px;margin-bottom:16px}
+.dl cite{font-style:normal;font-weight:700;font-size:15px}
+.dl .st{color:var(--terra);letter-spacing:.2em;display:block;margin-bottom:10px}
+@media(min-width:900px){.dl{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* pedido */
+.ped{background:var(--louca)}
+.ped .in{max-width:760px}
+.ped p.sb{margin-bottom:26px}
+fieldset{border:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-bottom:22px}
+legend{font-weight:700;margin-bottom:12px;font-size:18px}
+fieldset label{display:flex;align-items:center;padding:10px 14px;background:var(--creme);border:2px solid var(--tinta);border-radius:6px;font-weight:500;font-size:16px}
+fieldset label:has(input[type=checkbox]:checked){background:var(--tinta);color:var(--creme)}
+label:has(:focus-visible){outline:3px solid var(--terra);outline-offset:2px}
+[data-pedido]>label{display:block;font-weight:700;margin-bottom:8px}
+input[type=text]{padding:10px 14px;border:2px solid var(--tinta);border-radius:6px;background:var(--creme);font-family:inherit;margin-bottom:20px}
+[data-msg]{background:var(--creme);border-left:6px solid var(--terra);padding:16px 18px;margin-bottom:22px;font-size:16px}
+/* duvidas */
+.duv .in{max-width:820px}
+details{border-bottom:2px solid var(--tinta)}
+details:first-of-type{border-top:2px solid var(--tinta)}
+summary{font-family:'Bellota';font-weight:700;font-size:22px;padding:14px 0}
+details p{padding:0 0 20px;max-width:60ch;color:#46524d}
+.duv h2{margin-bottom:28px}
+/* horario */
+.hor{background:var(--tinta);color:var(--creme);padding-bottom:140px}
+.hor .rot{color:var(--louca)}
+.hor .in{display:grid;grid-template-columns:minmax(0,1fr);gap:40px}
+.hor table{border-collapse:collapse;width:100%;font-size:17px}
+.hor td{padding:12px 0;border-bottom:1px solid #3d4c47}
+.hor td:last-child{text-align:right;font-weight:700}
+.hor address{font-style:normal;font-size:20px;margin-bottom:22px;line-height:1.45}
+.hor .ig{display:block;margin-top:18px;color:var(--louca)}
+@media(min-width:900px){.hor .in{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:80px}}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:9;transform:translateY(200%);transition:transform .3s}
+.fixo.on{transform:none}
+.fixo .bt{width:100%}
+@media(min-width:900px){.fixo{display:none}}
+</style></head><body>
+<header class="topo">
+ <div class="foto"><img src="img/topo.jpg" alt="Torrada com figo, castanhas e mel no prato de louça" width="1200" height="643"></div>
+ <div class="tx">
+  <p class="marca" data-abre="0">Bruncheria · Centro, Juiz de Fora</p>
+  <h1 data-abre="1">Brunch, açaí e <em>cappuccino</em> no Centro de Juiz de Fora.</h1>
+  <p data-abre="2">Bowl de açaí, toasts, bagel e café na R. Oscar Vidal. Escolha o que quer e peça pelo WhatsApp.</p>
+  <div class="bs" data-abre="3"><a data-btn class="bt cl" href="https://wa.me/5532998313752?text=Oi%2C%20Gr%C3%A3o%20Moente%21%20Vim%20pelo%20site%20e%20quero%20pedir.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="bt cl" href="#vitrine" style="box-shadow:4px 4px 0 var(--louca)">Ver os pratos</a></div>
+ </div>
+</header>
+<div class="terraz"></div>
+<div class="faixa"><div class="in"><b>4,7</b><span>nota no Google · 616 avaliações</span></div></div>
+<section class="vit" id="vitrine"><div class="in">
+ <span class="rot">A vitrine</span><h2>O que sai da cozinha</h2>
+ <p class="sub">Seis pratos e bebidas que aparecem nas fotos da casa. Toque em pedir e a mensagem já vai pronta.</p>
+ <div class="grade">
+<article class="card" data-entra="foto"><div class="pic"><img src="img/acai.jpg" alt="Bowl de açaí com granola" loading="lazy"></div><div class="tx"><h3>Bowl de açaí com granola</h3><p>Banana, amêndoas laminadas, granola e uma flor por cima, servido na cumbuca de louça.</p><a data-btn class="bt" href="https://wa.me/5532998313752?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Bowl%20de%20a%C3%A7a%C3%AD%20com%20granola.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/brunch.jpg" alt="Brunch no prato" loading="lazy"></div><div class="tx"><h3>Brunch no prato</h3><p>Torradas, ovos com gergelim, figo, folhas, kimchi e um potinho de mel.</p><a data-btn class="bt" href="https://wa.me/5532998313752?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Brunch.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/bagel.jpg" alt="Bagel recheado" loading="lazy"></div><div class="tx"><h3>Bagel recheado</h3><p>Bagel de sementes com recheio colorido, servido no prato verde-água.</p><a data-btn class="bt" href="https://wa.me/5532998313752?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Bagel%20recheado.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/capp.jpg" alt="Cappuccino da casa" loading="lazy"></div><div class="tx"><h3>Cappuccino da casa</h3><p>Servido em copo de vidro com espuma bem cremosa. Elogiado nas avaliações do Google.</p><a data-btn class="bt" href="https://wa.me/5532998313752?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Cappuccino.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/legumes.jpg" alt="Panelinha de legumes" loading="lazy"></div><div class="tx"><h3>Panelinha de legumes</h3><p>Legumes coloridos e rodelas douradas, servidos na panelinha de cerâmica.</p><a data-btn class="bt" href="https://wa.me/5532998313752?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Panelinha%20de%20legumes.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/g_waffle.jpg" alt="Toast doce no prato" loading="lazy"></div><div class="tx"><h3>Toast doce no prato</h3><p>Fatias douradas com flores por cima, no prato de louça.</p><a data-btn class="bt" href="https://wa.me/5532998313752?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Toast%20doce.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+
+ </div>
+</div></section>
+<section class="casa"><div class="in">
+ <div data-entra="foto"><div class="pic"><img src="img/casa.jpg" alt="Corredor de parede terracota que dá para o pátio com mesas e plantas" loading="lazy"></div></div>
+ <div>
+  <span class="rot">A casa</span><h2>Da parede terracota ao pátio com plantas</h2>
+  <p class="fr" data-palavras>Um corredor cor de barro leva até as mesas do pátio, entre vasos e folhagem.</p>
+  <p class="fi">É a porta de entrada da Grão Moente, no Centro de Juiz de Fora.</p>
+ </div>
+</div></section>
+<section class="gal"><div class="in">
+ <span class="rot">Na mesa</span><h2>Mais de perto</h2>
+ <p class="sub">Detalhes das fotos da casa: a torrada, os copos gelados, o ovo com gergelim.</p>
+ <div class="gg"><figure class="g1"><img src="img/g_toast.jpg" alt="Torrada com cobertura no prato verde-água" loading="lazy"></figure><figure class="g2"><img src="img/g_gelada.jpg" alt="Bebida gelada com limão" loading="lazy"></figure><figure class="g3"><img src="img/g_verde.jpg" alt="Bebida gelada verde no copo" loading="lazy"></figure><figure class="g4"><img src="img/g_ovos.jpg" alt="Ovos com gergelim e figo" loading="lazy"></figure></div>
+</div></section>
+<section class="dep"><div class="in">
+ <span class="rot">No Google</span><h2>Quem deu 5 estrelas</h2>
+ <div class="dl">
+  <blockquote data-entra="sobe"><span class="st" aria-label="5 estrelas">★★★★★</span><p>Comida excelente, muito bem temperada, destaque pra focaccia pulled pork! As bebidas também excelentes. O cardápio tem várias opções vegetarianas e veganas, a cumbuca é uma delas.</p><cite>Gabriela A., no Google</cite></blockquote>
+  <blockquote><span class="st" aria-label="5 estrelas">★★★★★</span><p>Experiência muito boa! Um lugar muito aconchegante, com o cappuccino da casa delicioso. Minhas amigas experimentaram um chocolate quente com espuma de macadamia que estava muito bom também!  E claro o  croissant, estava muito bom!</p><cite>Katia F., no Google</cite></blockquote>
+  <blockquote><span class="st" aria-label="5 estrelas">★★★★★</span><p>Atendimento maravilhoso, ambiente aconchegante e um cardápio sem palavras. E pra completar a perfeição: é pet friendly</p><cite>Vinicius M., no Google</cite></blockquote>
+ </div>
+</div></section>
+<section class="ped"><div class="in">
+ <span class="rot" style="color:var(--tinta)">Monte o pedido</span><h2>Escolha e mande no WhatsApp</h2>
+ <p class="sb">Marque o que quer. A mensagem se escreve sozinha e abre a conversa com a casa.</p>
+ <form data-pedido="5532998313752" data-oi="Oi, Grão Moente! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?" onsubmit="return false">
+  <fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="Bowl de açaí" checked>Bowl de açaí</label><label><input type="checkbox" value="Brunch">Brunch</label><label><input type="checkbox" value="Bagel">Bagel</label><label><input type="checkbox" value="Cappuccino">Cappuccino</label><label><input type="checkbox" value="Toast doce">Toast doce</label><label><input type="checkbox" value="Panelinha de legumes">Panelinha de legumes</label></fieldset>
+  <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Grão Moente! Vim pelo site e quero fazer um pedido.</p>
+  <a data-btn data-envia class="bt" href="https://wa.me/5532998313752" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</div></section>
+<section class="duv"><div class="in">
+ <span class="rot" style="color:var(--terra)">Dúvidas</span><h2>O que mais perguntam</h2>
+ <details><summary>Como faço o pedido?</summary><p>Marque os itens em "Monte o pedido" ou toque em "Pedir este" no prato. A conversa abre no WhatsApp da casa com a mensagem pronta.</p></details>
+ <details><summary>Quanto custa?</summary><p>Os valores a casa passa na conversa do WhatsApp.</p></details>
+ <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp: a casa responde se entrega e para onde.</p></details>
+ <details><summary>Qual o horário?</summary><p>De segunda a sexta, das 9h às 19h. Sábado e domingo, das 9h às 17h.</p></details>
+ <details><summary>Dá para ir até a casa?</summary><p>Sim: R. Oscar Vidal, 271, Centro, Juiz de Fora.</p></details>
+ <details><summary>Aceita pets?</summary><p>Uma avaliação no Google diz que a casa é pet friendly. Confirme no WhatsApp antes de ir.</p></details>
+</div></section>
+<section class="hor"><div class="in">
+ <div><span class="rot">Endereço</span><h2>Venha tomar um café</h2>
+  <address>Grão Moente Bruncheria<br>R. Oscar Vidal, 271 · Centro<br>Juiz de Fora · MG · 36016-290</address>
+  <a data-btn class="bt cl" href="https://wa.me/5532998313752?text=Oi%2C%20Gr%C3%A3o%20Moente%21%20Vim%20pelo%20site%20e%20queria%20saber%20mais." target="_blank" rel="noopener">Falar no WhatsApp</a>
+  <a class="ig" href="https://www.instagram.com/graomoente.cafe/" target="_blank" rel="noopener">@graomoente.cafe no Instagram</a></div>
+ <div><span class="rot">Horário</span>
+  <table><tr><td>Segunda a sexta</td><td>9h às 19h</td></tr><tr><td>Sábado</td><td>9h às 17h</td></tr><tr><td>Domingo</td><td>9h às 17h</td></tr></table></div>
+</div></section>
+<div class="fixo" id="fixo"><a data-btn class="bt" href="https://wa.me/5532998313752?text=Oi%2C%20Gr%C3%A3o%20Moente%21%20Vim%20pelo%20site%20e%20quero%20pedir.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>addEventListener('scroll',()=>document.getElementById('fixo').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script>
+</body></html>
